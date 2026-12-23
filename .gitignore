@@ -1,0 +1,15 @@
+.runtime/
+config/agentic-trader.local.env
+trade-monitor/.env.local
+trade-monitor/.env.production.local
+
+# Agent checkpoints (D-GITIGNORE-CHECKPOINTS)
+checkpoints/
+
+# Project files, not product (D-GITIGNORE-PROJECT-FILES)
+reports/
+*-DATA-USAGE-REPORT.md
+TOKEN-USAGE-*.md
+# D-CHANGELOG-GITIGNORE
+*CHANGELOG.md
+*CHANGELOG.html
